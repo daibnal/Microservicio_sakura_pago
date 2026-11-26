@@ -12,7 +12,6 @@ public class RegistroPago {
 	@NotNull(message = "La reserva es obligatoria")
 	private Long reservaId;
 
-	@NotNull(message = "El cliente es obligatorio")
 	private Long idCliente;
 
 	@NotBlank(message = "El nombre del cliente es obligatorio")

@@ -27,7 +27,7 @@ public class Pago {
 	@Column(nullable = false)
 	private Long reservaId;
 
-	@Column(nullable = false)
+	@Column
 	private Long idCliente;
 
 	@Column(nullable = false, length = 120)
